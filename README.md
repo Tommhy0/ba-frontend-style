@@ -16,11 +16,22 @@ python -m http.server 8765 --bind 127.0.0.1
 
 | 想试什么 | 页面 |
 | --- | --- |
+| 查单词、看分级、导出复习清单 | [词梯](http://127.0.0.1:8765/examples/word-ladder/) |
 | 工作台、表单、设置和底部导航 | [工作台](http://127.0.0.1:8765/examples/demo.html) |
 | 按钮、设置外壳和导航样式 | [组件变体](http://127.0.0.1:8765/examples/variants-lab.html) |
 | 点击光效 | [点击效果](http://127.0.0.1:8765/examples/upstream-fx-lab.html) |
 | 蓝紫启动转场和任务完成动画 | [动效演示](http://127.0.0.1:8765/examples/motion-lab.html) |
 | 生成自己的程序标题标志 | [标题生成器](http://127.0.0.1:8765/examples/logo-generator.html) |
+
+## 实战示例 · 词梯
+
+[词梯](examples/word-ladder/) 是视频里改造的英语单词分级工具。输入 `aba`，点选 **abandon**，看看释义、等级和难度。再打开底部的「批量查询」，点「填入示例」比较一组生词。
+
+[![词梯示例的搜索框、分级数据、底部导航和右上角设置入口](examples/word-ladder/preview.webp)](examples/word-ladder/)
+
+[打开本地预览](http://127.0.0.1:8765/examples/word-ladder/) · [操作说明与源码](examples/word-ladder/README.md)
+
+视频使用本地完整版。仓库示例含 72 个原创词条和 13 套词表，等级和难度用于演示界面。查询、筛选和 CSV 导出均在浏览器内完成。
 
 ## 用在你的项目里
 
@@ -34,4 +45,4 @@ python -m http.server 8765 --bind 127.0.0.1
 
 ## 许可证
 
-原创部分采用 [MIT](LICENSE)；第三方组件沿用各自的许可证。
+技能原创部分采用 [MIT](LICENSE)。第三方组件沿用各自的许可证。词梯程序的使用范围见[示例说明](examples/word-ladder/README.md#数据与使用范围)。
