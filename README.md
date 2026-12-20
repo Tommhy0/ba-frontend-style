@@ -43,6 +43,16 @@ python -m http.server 8765 --bind 127.0.0.1
 
 **Qt、WPF、Unity 等项目：** 用现有框架实现同样的视觉规则和交互，不必为了套主题改成网页。可以先看[跨技术栈适配说明](references/integration.md)。
 
+## 点击动效怎么选
+
+| 使用场景 | 接入方式 | 渲染与输出 |
+| --- | --- | --- |
+| 网页、Electron、WebView | 默认使用 [CialloKing/ba-click-fx](https://github.com/CialloKing/ba-click-fx) 1.3.9，见[网页接入](references/homepage-study.md) | WebGL2，支持 Canvas2D 回退 |
+| 在原生应用内复用网页效果，或选用 Unity 点击效果 | 随附 [BA-ClickFX-Portable 1.2.0](assets/BA-ClickFX-Portable/README.md)，MIT，支持 C++20 和 C ABI | CPU、OpenGL、GLES、Windows D3D11，输出 RGBA8 Screen 图层 |
+| 复用桌面版模拟与线性特效层 | 可选 [CialloKing/ba-click-fx-desktop](https://github.com/CialloKing/ba-click-fx-desktop) 的 [跨平台渲染 SDK](https://github.com/CialloKing/ba-click-fx-desktop/tree/main/sdk/render)，GPL v2，单独安装 | CPU、OpenGL、GLES，输出线性浮点 RGBA |
+
+原生项目可运行[五帧示例](references/native-click.md)。默认离线构建内置库，选择外部 SDK 时只链接已安装的库。网页示例无需编译 C++。上游的桌面覆盖层应用面向 Windows，跨平台接入使用其 `sdk/render` 子目录。
+
 ## 许可证
 
 技能原创部分采用 [MIT](LICENSE)。第三方组件沿用各自的许可证。词梯程序的使用范围见[示例说明](examples/word-ladder/README.md#数据与使用范围)。
