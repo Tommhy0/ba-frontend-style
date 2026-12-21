@@ -1,5 +1,17 @@
 # BA Frontend Style
 
+<p align="center">
+  <a href="https://github.com/Tommhy0/ba-frontend-style/stargazers"><img src="badges/stars.svg" alt="GitHub Stars"></a>
+  <a href="CHANGELOG.md"><img src="badges/version.svg" alt="技能版本"></a>
+  <a href="LICENSE"><img src="badges/license.svg" alt="MIT"></a>
+</p>
+
+<p align="center">
+  <a href="#快速预览"><img src="badges/preview.svg" alt="快速预览"></a>
+  <a href="#用在你的项目里"><img src="badges/integration.svg" alt="接入指南"></a>
+  <a href="examples/word-ladder/README.md"><img src="badges/word-ladder.svg" alt="词梯示例"></a>
+</p>
+
 把《蔚蓝档案》风格用在你已有的网页、桌面程序或游戏工具里。这个技能提供配色、字体、组件和动效的设计规则，也附带可以直接运行的网页示例。适合给现有项目换一套界面，或者从工作台示例开始做新界面。
 
 ## 快速预览
