@@ -51,7 +51,7 @@ python -m http.server 8765 --bind 127.0.0.1
 
 > 用 $ba-frontend-style 改造现有前端。先统一配色、按钮和设置页，保留业务逻辑、数据和现有操作流程。
 
-**手动接入网页：** 从 [工作台示例源码](examples/demo.html) 挑需要的组件。[ba.css](assets/ba.css) 是基础主题；[ba-content.css](assets/ba-content.css) 提供内容列表和批量操作样式；[ba-variants.css](assets/ba-variants.css) 提供更多控件变体。复制资源时保留相对路径，动效接入方式见 [SKILL.md](SKILL.md)。
+**手动接入网页：** 从 [工作台示例源码](examples/demo.html) 挑需要的组件。[ba.css](assets/ba.css) 是基础主题；[ba-content.css](assets/ba-content.css) 提供内容列表和批量操作样式；[ba-variants.css](assets/ba-variants.css) 提供更多控件变体；[ba-cursors.css](assets/ba-cursors.css) 搭配 [assets/cursors/](assets/cursors/) 提供 BlueArchive SVG 鼠标指针。复制资源时保留相对路径，动效接入方式见 [SKILL.md](SKILL.md)。
 
 **Qt、WPF、Unity 等项目：** 用现有框架实现同样的视觉规则和交互，不必为了套主题改成网页。可以先看[跨技术栈适配说明](references/integration.md)。
 
